@@ -2,4 +2,5 @@
 
 <% @lists.each do |list| %>
   <p><%= list.name %></p>
+    <%= image_tag list.image_url, alt: list.name, width: 200 if list.image_url.present? %>
 <% end %>
