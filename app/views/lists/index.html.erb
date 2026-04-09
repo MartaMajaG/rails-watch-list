@@ -5,9 +5,10 @@
   </div>
 </div>
 <% @lists.each do |list| %>
-<div>
-  <p><%= list.name %></p>
-    <%= image_tag list.image_url, alt: list.name, width: 200 if list.image_url.present? %>
-</div>
-
+  <div class="card-product">
+    <%= image_tag list.image_url if list.image_url.present? %>
+    <div class="card-product-infos">
+      <h2><%= list.name %></h2>
+    </div>
+  </div>
 <% end %>
