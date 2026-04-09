@@ -1,6 +1,13 @@
-<h1>My Lists</h1>
-
+<div class="banner">
+  <div class="container">
+    <h1>My Lists</h1>
+    <p>Your movie collections</p>
+  </div>
+</div>
 <% @lists.each do |list| %>
+<div>
   <p><%= list.name %></p>
     <%= image_tag list.image_url, alt: list.name, width: 200 if list.image_url.present? %>
+</div>
+
 <% end %>
